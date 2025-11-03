@@ -1,0 +1,12 @@
+﻿.video-player {
+    text-align: center;
+}
+
+.video-player video {
+    width: 100%;
+    min-width: 400px;
+    max-width: 1400px;
+    display: inline-block;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}

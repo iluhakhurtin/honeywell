@@ -1,0 +1,31 @@
+﻿@{
+    ViewData["Title"] = "Video Catalogue";
+}
+
+@section Stylesheets {
+    <environment include="Development">
+    </environment>
+    <environment exclude="Development">
+    </environment>
+}
+
+@section Scripts {
+    <environment include="Development">
+    </environment>
+    <environment exclude="Development">
+    </environment>
+}
+
+@{
+    const string videoCatalogueID = "uxVideoCatalogue";
+}
+
+@*render partial components*@
+@await Html.PartialAsync("~/Views/Partials/_VideoCataloguePartial.cshtml", new IDViewModel() { ID = videoCatalogueID })
+
+<script type="text/javascript" language="javascript">
+    //create partial components js objects
+    $(document).ready(function () {
+        uxVideoCatalogue = new _VideoCataloguePartial('#@(videoCatalogueID)', '@Url.Content("~/uploads/")', '@Url.Content("~/api/videofiles/")');
+    });
+</script>

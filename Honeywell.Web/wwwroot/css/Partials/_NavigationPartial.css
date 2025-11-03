@@ -1,0 +1,23 @@
+﻿.navigation {
+    display: flex;
+    justify-content: flex-start;
+    background-color: #333;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 5px;
+}
+
+.navigation button {
+    background-color: #555;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-right: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.navigation button:hover {
+    background-color: #777;
+}
